@@ -9,8 +9,8 @@
 
 Склонировать репозиторий, создать необходимые папки и запустить контейнер можно, применив следующую команду:
 ```bash
-# TODO 
-git clone https://gitlab.avpt.ru/ml-team/ollama-webui-docker.git && cd ollama-webui-docker && mkdir -p ollama_data openwebui_data && docker compose up -d
+
+git clone https://github.com/BoNA1992/ollama-webui-docker.git && cd ollama-webui-docker && mkdir -p ollama_data openwebui_data && docker compose up -d
 ```
 ## Проверьте работу:
 ```bash
